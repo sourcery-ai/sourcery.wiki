@@ -15,6 +15,8 @@ Get it here:
 The Sourcery GitHub app gives you the power of Sourcery for your whole team.
 Install the app and it will refactor all pull requests on your repo, branching off new PRs that can be merged in straight away.
 
+- [[GitHub App Usage]]
+
 Install it here (currently only available for open source repos):
 - https://github.com/apps/sourcery-ai
 
