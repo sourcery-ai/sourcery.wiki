@@ -1,3 +1,11 @@
+## How does it work?
+
+Sourcery scans the currently open Python file. If it finds improvements in your code it returns them as a list of refactorings. You can see these in the editor as highlighted sections of code.
+
+## How do I see all the refactorings?
+
+The refactorings appear in the Sourcery tool window (which appears at the bottom of the screen). You can click on each refactoring to scroll to it. To see a diff of the suggested changes, click on the arrow next to it in the tool window to expand it.
+
 ## How do I apply a refactoring?
 There are 3 options:
 
