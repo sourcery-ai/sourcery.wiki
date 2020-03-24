@@ -1,6 +1,4 @@
-Sourcery refactors Python using AI.
-
-Sourcery is available as a GitHub App and as a IDE plugin
+Sourcery refactors Python using AI. It is available as a GitHub App and as a IDE plugin
 
 ## Sourcery IDE Plugins
 
