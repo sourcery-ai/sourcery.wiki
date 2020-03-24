@@ -4,7 +4,10 @@ Sourcery refactors Python using AI. It is available as a GitHub App and as a IDE
 
 Sourcery via IDE works as an AI-powered coding assistant which helps you write better Python code faster. It works by providing refactoring suggestions on the fly that you can instantly integrate into your code.
 
-Sourcery is currently available for PyCharm and VS Code - get it here:
+- [[PyCharm Usage]]
+- [[VS Code Usage]]
+
+Get it here:
 - https://sourcery.ai/download/
 
 ## Sourcery GitHub App
