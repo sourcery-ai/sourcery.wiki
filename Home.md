@@ -17,6 +17,6 @@ Install the app and it will refactor all pull requests on your repo, branching o
 
 - [[GitHub App Usage]]
 
-Install it here (currently only available for open source repos):
+Install it here:
 - https://github.com/apps/sourcery-ai
 
