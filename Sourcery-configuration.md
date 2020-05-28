@@ -1,4 +1,4 @@
-# Sourcery configuration
+## The Sourcery configuration file
 
 Sourcery reads configuration settings from `.sourcery.yml` in the project directory.
 
