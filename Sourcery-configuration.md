@@ -30,7 +30,6 @@ Paths that Sourcery will ignore and won't be refactored.
 
 The GitHub Bot always ignores `.github/workflow/*` as the workflows folder cannot be updated by bots.
 
-TODO Add description of how this works
 ```yaml
 ignore: 
   - data/*
