@@ -4,11 +4,6 @@ When first installed the app will scan all repos it is given permissions for. If
 
 From then on Sourcery will scan every new pull request. If it finds suggestions in the changed files, it will create a new PR branched off the new PR branch. This PR can then be reviewed and merged into your PR.
 
-
-## Configuration
-
-Sourcery GitHub app cannot currently be configured but this will be coming soon.
-
 ## Disabling Sourcery
 
 There are 2 ways to disable Sourcery on a repo:
