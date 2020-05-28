@@ -28,7 +28,7 @@ These apply just to the GitHub Bot:
 ### `ignore` <a name="ignore"></a>
 Paths that Sourcery will ignore and won't be refactored.
 
-The GitHub Bot always ignores `.github/workflow/*` as the workflows folder cannot be updated by bots.
+The GitHub Bot always ignores `.github/workflows/*` as the workflows folder cannot be updated by bots.
 
 ```yaml
 ignore: 
