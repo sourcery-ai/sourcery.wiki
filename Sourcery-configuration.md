@@ -1,6 +1,6 @@
 ## The Sourcery configuration file
 
-Sourcery reads configuration settings from `.sourcery.yml` in the project directory.
+Sourcery reads configuration settings from `.sourcery.yaml` in the project directory.
 
 The config file uses YAML syntax. If you are new to YAML see "[Learn YAML in 5 minutes](https://www.codeproject.com/Articles/1214409/Learn-YAML-in-five-minutes)".
 
