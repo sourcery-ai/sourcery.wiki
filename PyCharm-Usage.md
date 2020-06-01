@@ -13,6 +13,11 @@ There are 3 options:
 2. Hover the mouse over the refactoring and a lightbulb will appear. Click the lightbulb and apply the refactoring.
 3. Right click on the suggested refactoring in the Sourcery window and select the `Refactor function` option
 
+## How do I configure Sourcery?
+
+You can configure Sourcery to ignore certain files or folders  in your project.
+Please see the [[Sourcery configuration]] section for details.
+
 ## How do I disable Sourcery on a function?
 There are 3 options:
 
