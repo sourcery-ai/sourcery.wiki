@@ -29,3 +29,8 @@ There are 3 options:
    ```
 2. Press Alt+Enter on the suggested refactoring and select the `Disable Sourcery for this function` option
 3. Right click on the suggested refactoring in the code editor and select the `Disable Sourcery for this function` option
+
+## How do I refactor my whole project?
+The Sourcery plugins can only currently refactor one file at a time.
+
+If you have the Sourcery [GitHub Bot](https://github.com/apps/sourcery-ai) installed you can request to refactor a whole repo from the sourcery website dashboard.
