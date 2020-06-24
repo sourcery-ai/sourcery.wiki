@@ -25,3 +25,8 @@ There are 2 options:
        return a + b
    ```
 2. Bring up the quick fix menu for the refactoring and select the `Disable Sourcery for this function` option
+
+## How do I refactor my whole project?
+The Sourcery plugins can only currently refactor one file at a time.
+
+If you have the Sourcery [GitHub Bot](https://github.com/apps/sourcery-ai) installed you can request to refactor a whole repo from the sourcery website dashboard.
