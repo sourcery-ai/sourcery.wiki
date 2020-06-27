@@ -1,0 +1,23 @@
+
+Sourcery can be configured at a function level to skip refactoring.
+- The whole function can be skipped with `# sourcery skip`
+- Specific refactorings`# sourcery skip: <refactoring_id1>, <refactoring_id2>`
+
+### Skip entire function
+Sourcery can be disabled on a function with a `# sourcery skip` comment:
+```python
+def func(a, b):  # sourcery skip
+   c = a + b
+   return c
+```
+
+### Skip specific refactorings
+Sourcery will skip specific refactorings if their ids are included in a skip comment:
+```python
+def func(a, b):  # sourcery skip: inline-immediately-returned-variable
+   c = a + b
+   return c
+```
+These refactoring ids are displayed in the plugin suggestions and GitHub Bot comments for easy lookup.
+
+It is also possible to globally skip specific refactoring ids in the [[Sourcery configuration file|Sourcery configuration#refactor.skip]].
