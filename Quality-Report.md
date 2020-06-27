@@ -19,6 +19,12 @@ Flow-breaking structures are things like conditionals, loops and complex series 
 
 Full details of how this metric is calculated are contained in the [Cognitive Complexity: A new way of measuring understandability](https://www.sonarsource.com/docs/CognitiveComplexity.pdf) white paper by G. Ann Campbell of SonarSource.
 
+### How to improve it
+
+An important way to reduce the complexity of your code is to reduce the amount of nesting. 
+ - [Merging nested if conditions](https://sourcery.ai/blog/explaining-refactorings-1/) is a quick win.
+ - Introducing guard clauses can also be useful, if there are conditions that are checked at the beginning of your method.
+
 ## Method Length
 
 The method length metric is a measure of how long each method is on average. It is based on the number of nodes in the method's [Abstract Syntax Tree](https://en.wikipedia.org/wiki/Abstract_syntax_tree).
