@@ -55,7 +55,7 @@ refactor:
     - de-morgan
 ```
 
-It is also possible to skip refactorings in the code using [[skip comments|Disable refactorings#skip-comments]].
+It is also possible to skip refactorings in the code using [[skip comments|Skipping refactorings#skip-comments]].
 
 ### `github.labels` <a name="github.labels"></a>
 Add labels to any PRs create by Sourcery.
