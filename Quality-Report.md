@@ -24,6 +24,7 @@ Full details of how this metric is calculated are contained in the [Cognitive Co
 An important way to reduce the complexity of your code is to reduce the amount of nesting. 
  - [Merging nested if conditions](https://sourcery.ai/blog/explaining-refactorings-1/) is a quick win.
  - Introducing guard clauses can also be useful, if there are conditions that are checked at the beginning of your method.
+ - Extracting out chunks of related code into their own methods can also keep nesting to a minimum.
 
 ## Method Length
 
