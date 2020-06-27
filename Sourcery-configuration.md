@@ -44,9 +44,9 @@ ignore:
 ```
 
 ### `refactor.skip` <a name="refactor.skip"></a>
-Refactoring ids to skip
+Refactoring ids to skip. These refactoring ids are displayed in the plugin suggestions and GitHub Bot comments for easy lookup.
 
-These refactorings will never be suggested by Sourcery
+These refactorings will never be suggested by Sourcery.
 
 ```yaml
 refactor:
@@ -54,6 +54,8 @@ refactor:
     - assign-if-exp
     - de-morgan
 ```
+
+It is also possible to skip refactorings in the code using [[skip comments|Disable refactorings#skip-comments]].
 
 ### `github.labels` <a name="github.labels"></a>
 Add labels to any PRs create by Sourcery.
