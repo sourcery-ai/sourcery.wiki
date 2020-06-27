@@ -19,7 +19,7 @@ You can configure Sourcery to ignore certain files or folders  in your project.
 Please see the [[Sourcery configuration]] section for details.
 
 ## How do I disable Sourcery refactorings?
-Please see [[disable refactorings]] on how to do this. The PyCharm plugin has shortcuts to adds these comments automatically.
+Please see [[skipping refactorings]] on how to do this. The PyCharm plugin has shortcuts to adds these comments automatically.
 
 ## How do I refactor my whole project?
 The Sourcery plugins can only currently refactor one file at a time.
