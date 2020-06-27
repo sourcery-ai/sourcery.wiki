@@ -4,7 +4,7 @@ Sourcery can be configured to skip refactorings:
 
 ## Skip Comments
 
-Sourcery can be configured at a function level to skip refactoring.
+Sourcery can be configured at a function level to skip refactorings.
 - The whole function can be skipped with - `# sourcery skip`
 - Specific refactorings can be skipped with - `# sourcery skip: <refactoring_id1>, <refactoring_id2>`
 
