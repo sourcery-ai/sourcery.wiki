@@ -9,15 +9,22 @@ Here are the default settings that will be used if the config file doesn't exist
 ```yaml
 ignore: []
 
+refactor:
+  skip: []
+
 github:
   labels: []
   ignore_labels: [sourcery-ignore]
   sourcery_branch: sourcery/{base_branch}
 ```
 
-## Sourcery options 
-These apply both to editor plugins and the GitHub Bot:
+## Sourcery options
+These are general settings that apply both to editor plugins and the GitHub Bot:
 - [`ignore`](#ignore)
+
+## Refactor options
+These change how refactoring works and apply to editor plugins and the GitHub Bot:
+- [`refactor.skip`](#refactor.skip)
 
 ## GitHub options
 These apply just to the GitHub Bot:
@@ -34,6 +41,18 @@ The GitHub Bot always ignores `.github/workflows/*` as the workflows folder cann
 ignore: 
   - data/*
   - .venv/*
+```
+
+### `refactor.skip` <a name="refactor.skip"></a>
+Refactoring ids to skip
+
+These refactorings will never be suggested by Sourcery
+
+```yaml
+refactor:
+  skip:
+    - assign-if-exp
+    - de-morgan
 ```
 
 ### `github.labels` <a name="github.labels"></a>
