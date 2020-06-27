@@ -16,15 +16,7 @@ Refactorings are applied via a Quick Fix:
 3. Hovering over the refactoring in the Problems window will also show this lightbulb.
 
 ## How do I disable Sourcery on a function?
-There are 2 options:
-
-1. Add this comment to the function definition: `# sourcery off`.\
-   For example:
-   ```python
-   def func(a, b):  # sourcery off
-       return a + b
-   ```
-2. Bring up the quick fix menu for the refactoring and select the `Disable Sourcery for this function` option
+Please see [[Skip comments]] on how to do this. The VSCode extension has shortcuts to adds these comments automatically.
 
 ## How do I refactor my whole project?
 The Sourcery plugins can only currently refactor one file at a time.
