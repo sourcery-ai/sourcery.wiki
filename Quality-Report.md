@@ -1,3 +1,9 @@
+The quality report shows how the changes in a pull request have affected code quality in the affected files.
+
+The first section shows the quality score, complexity and method length averaged over all of the code in these files, along with the change in the number of lines.
+
+The second section then breaks this down per file, while the last section shows up to five individual methods that have the lowest quality score.
+
 ## Quality Score
 
 The quality score is a mark out of 10 for code quality. It is a blend of the complexity and method length metrics.
