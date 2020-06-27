@@ -18,17 +18,8 @@ There are 3 options:
 You can configure Sourcery to ignore certain files or folders  in your project.
 Please see the [[Sourcery configuration]] section for details.
 
-## How do I disable Sourcery on a function?
-There are 3 options:
-
-1. Add this comment to the function definition: `# sourcery off`.\
-   For example:
-   ```python
-   def func(a, b):  # sourcery off
-       return a + b
-   ```
-2. Press Alt+Enter on the suggested refactoring and select the `Disable Sourcery for this function` option
-3. Right click on the suggested refactoring in the code editor and select the `Disable Sourcery for this function` option
+## How do I disable Sourcery refactorings?
+Please see [[Skip comments]] on how to do this. The PyCharm plugin has shortcuts to adds these comments automatically.
 
 ## How do I refactor my whole project?
 The Sourcery plugins can only currently refactor one file at a time.
