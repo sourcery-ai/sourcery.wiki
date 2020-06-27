@@ -24,3 +24,8 @@ Full details of how this metric is calculated are contained in the [Cognitive Co
 The method length metric is a measure of how long each method is on average. It is based on the number of nodes in the method's [Abstract Syntax Tree](https://en.wikipedia.org/wiki/Abstract_syntax_tree).
 
 It is better for methods to be concise and to do one thing, so this metric penalises overly long methods.
+
+### How to improve it
+
+The primary way to improve code that scores poorly on this metric is to break up large functions into smaller ones.
+You can take a look at our blog post [here](https://sourcery.ai/blog/five-refactoring-tips/) for a practical example of how to do this.
