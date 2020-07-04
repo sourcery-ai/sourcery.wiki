@@ -15,6 +15,7 @@ refactor:
 github:
   labels: []
   ignore_labels: [sourcery-ignore]
+  request_review: none
   sourcery_branch: sourcery/{base_branch}
 ```
 
@@ -28,8 +29,9 @@ These change how refactoring works and apply to editor plugins and the GitHub Bo
 
 ## GitHub options
 These apply just to the GitHub Bot:
-- [ `github.labels` ](#github.labels)
 - [ `github.ignore_labels` ](#github.ignore_labels)
+- [ `github.labels` ](#github.labels)
+- [ `github.request_review` ](#github.request_review)
 - [ `github.sourcery_branch` ](#github.sourcery_branch)
 
 ### `ignore` <a name="ignore"></a>
@@ -57,6 +59,17 @@ refactor:
 
 It is also possible to skip refactorings in the code using [[skip comments|Skipping refactorings#skip-comments]].
 
+### `github.ignore_labels` <a name="github.ignore_labels"></a>
+Labels to ignore.
+
+PRs with any of these labels will be ignored by Sourcery.
+
+```yaml
+github:
+  ignore_labels:
+    - sourcery-ignore
+```
+
 ### `github.labels` <a name="github.labels"></a>
 Add labels to any PRs create by Sourcery.
 
@@ -68,15 +81,28 @@ github:
     - build-ignore
 ```
 
-### `github.ignore_labels` <a name="github.ignore_labels"></a>
-Labels to ignore.
-
-PRs with any of these labels will be ignored by Sourcery.
-
+### `github.request_review` <a name="github.request_review"></a>
+Request review on created Sourcery PRs
+                                                                                 
+Possible values:
+- `none` - don't request a review - the default
+- `author` - the author of the original PR or the sender of the refactor request
+- `owner` - the owner of the base repository - this is not valid for organizations
+- `user@name` - a specific user
+- `team@name` - a specific team
+                                                                                 
+One value will apply to both origin and forked PRs:
 ```yaml
-github:
-  ignore_labels:
-    - sourcery-ignore
+github:                                                                                 
+  request_review: author
+```
+                                                                                 
+Or you can also specify separate values:
+```yaml
+github:                                                                                 
+  request_review:
+    origin: author
+    forked: owner
 ```
 
 ## `github.sourcery_branch` <a name="github.sourcery_branch"></a>
