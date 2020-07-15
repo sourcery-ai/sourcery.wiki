@@ -12,6 +12,10 @@ ignore: []
 refactor:
   skip: []
 
+metrics:
+  enabled: false
+  quality_threshold: 5.0
+
 github:
   labels: []
   ignore_labels: [sourcery-ignore]
@@ -26,6 +30,12 @@ These are general settings that apply both to editor plugins and the GitHub Bot:
 ## Refactor options
 These change how refactoring works and apply to editor plugins and the GitHub Bot:
 - [`refactor.skip`](#refactor.skip)
+
+## Metrics options
+These configure how code metrics are displayed in the editor plugins. These are
+only available in VS Code at present.
+- ['metrics.enabled'](#metrics.enabled)
+- ['metrics.quality_threshold'](#metrics.quality_threshold)
 
 ## GitHub options
 These apply just to the GitHub Bot:
@@ -58,6 +68,14 @@ refactor:
 ```
 
 It is also possible to skip refactorings in the code using [[skip comments|Skipping refactorings#skip-comments]].
+
+### `metrics.enabled` <a name="metrics.enabled"></a>
+Whether to show code metrics in the VS Code extension. When enabled you can hover over the definition of a method
+to view its quality score, cognitive complexity and method size.
+
+### `metrics.quality_threshold` <a name="metrics.quality_threshold"></a>
+Sourcery's code quality score is a mark out of 10 for the code quality of a method. If the metrics are enabled,
+methods with a score below this threshold will be shown as warnings in the Problems pane.
 
 ### `github.ignore_labels` <a name="github.ignore_labels"></a>
 Labels to ignore.
