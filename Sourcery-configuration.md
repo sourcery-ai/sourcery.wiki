@@ -34,8 +34,8 @@ These change how refactoring works and apply to editor plugins and the GitHub Bo
 ## Metrics options
 These configure how code metrics are displayed in the editor plugins. These are
 only available in VS Code at present.
-- ['metrics.enabled'](#metrics.enabled)
-- ['metrics.quality_threshold'](#metrics.quality_threshold)
+- [`metrics.enabled`](#metrics.enabled)
+- [`metrics.quality_threshold`](#metrics.quality_threshold)
 
 ## GitHub options
 These apply just to the GitHub Bot:
