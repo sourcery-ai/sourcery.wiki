@@ -16,7 +16,8 @@ Refactorings are applied via a Quick Fix:
 3. Hovering over the refactoring in the Problems window will also show this lightbulb.
 
 ## How do I disable Sourcery on a function?
-Please see [[skipping refactorings]] on how to do this. The VSCode extension has shortcuts to adds these comments automatically.
+Please see [[skipping refactorings]] on how to do this. The VSCode extension also provides code actions to add these comments automatically.
+Just select `Sourcery - skip suggested refactorings` from the quick fix menu.
 
 ## How do I refactor my whole project?
 The Sourcery plugins can only currently refactor one file at a time.
