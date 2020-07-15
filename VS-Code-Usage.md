@@ -4,6 +4,9 @@ Sourcery scans the currently open Python file. If it finds improvements in your 
 
 Hovering over a suggestion with the mouse will show you the suggested diff.
 
+The extension can also show you inline code metrics, giving you an instant view of your code quality.
+These can be enabled via the [[Sourcery configuration file|Sourcery configuration#metrics.enabled]].
+
 ## How do I see all the refactorings?
 
 The refactorings appear in the Problems window (Ctrl+Shift+M). You can navigate between problems using F8.
