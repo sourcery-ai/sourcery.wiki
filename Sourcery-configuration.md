@@ -73,9 +73,20 @@ It is also possible to skip refactorings in the code using [[skip comments|Skipp
 Whether to show code metrics in the VS Code extension. When enabled you can hover over the definition of a method
 to view its quality score, cognitive complexity and method size.
 
+```yaml
+metrics:
+  enabled: true
+```
+
 ### `metrics.quality_threshold` <a name="metrics.quality_threshold"></a>
 Sourcery's code quality score is a mark out of 10 for the code quality of a method. If the metrics are enabled,
 methods with a score below this threshold will be shown as warnings in the Problems pane.
+
+```yaml
+metrics:
+  enabled: true
+  quality_threshold: 4.0
+```
 
 ### `github.ignore_labels` <a name="github.ignore_labels"></a>
 Labels to ignore.
