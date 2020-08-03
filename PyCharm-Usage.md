@@ -2,6 +2,11 @@
 
 Sourcery scans the currently open Python file. If it finds improvements in your code it returns them as a list of refactorings. You can see these in the editor as highlighted sections of code.
 
+The extension can also show you inline code metrics, giving you an instant view of your code quality.
+These can be enabled via the [[Sourcery configuration file|Sourcery configuration#metrics.enabled]].
+Once enabled you can hover over a function's definition to get an instant view of its code quality, and
+functions with very low quality will show up as highlighted warnings.
+
 ## How do I see all the refactorings?
 
 The refactorings appear in the Sourcery tool window (which appears at the bottom of the screen). You can click on each refactoring to scroll to it. To see a diff of the suggested changes, click on the arrow next to it in the tool window to expand it.
