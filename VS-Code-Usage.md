@@ -6,6 +6,8 @@ Hovering over a suggestion with the mouse will show you the suggested diff.
 
 The extension can also show you inline code metrics, giving you an instant view of your code quality.
 These can be enabled via the [[Sourcery configuration file|Sourcery configuration#metrics.enabled]].
+Once enabled you can hover over a function's definition to get an instant view of its code quality, and
+functions with very low quality will show up as warnings in the Problems pane.
 
 ## How do I see all the refactorings?
 
