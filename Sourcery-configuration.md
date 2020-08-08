@@ -53,6 +53,7 @@ The GitHub Bot always ignores `.github/workflows/*` as the workflows folder cann
 ignore: 
   - data/*
   - .venv/*
+  - '*_test.py'  # Note that any strings beginning with * must be quoted
 ```
 
 ### `refactor.skip` <a name="refactor.skip"></a>
