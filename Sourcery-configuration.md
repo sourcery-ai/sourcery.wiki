@@ -71,7 +71,7 @@ refactor:
 It is also possible to skip refactorings in the code using [[skip comments|Skipping refactorings#skip-comments]].
 
 ### `metrics.enabled` <a name="metrics.enabled"></a>
-Whether to show code metrics in the VS Code extension. When enabled you can hover over the definition of a method
+Whether to show code metrics in the PyCharm and VS Code extensions. When enabled you can hover over the definition of a method
 to view its quality score, cognitive complexity and method size.
 
 ```yaml
