@@ -19,7 +19,7 @@ metrics:
 github:
   labels: []
   ignore_labels: [sourcery-ignore]
-  request_review: none
+  request_review: author
   sourcery_branch: sourcery/{base_branch}
 ```
 
@@ -115,24 +115,24 @@ github:
 Request review on created Sourcery PRs
                                                                                  
 Possible values:
-- `none` - don't request a review - the default
-- `author` - the author of the original PR or the sender of the refactor request
+- `author` - the author of the original PR or the sender of the refactor request - the default
+- `none` - nobody
 - `owner` - the owner of the base repository - this is not valid for organizations
-- `user@name` - a specific user
-- `team@name` - a specific team
+- `username` - a specific user
+- `org/teamname`- a specific team
                                                                                  
 One value will apply to both origin and forked PRs:
 ```yaml
 github:                                                                                 
-  request_review: author
+  request_review: owner
 ```
                                                                                  
 Or you can also specify separate values:
 ```yaml
 github:                                                                                 
   request_review:
-    origin: author
-    forked: owner
+    origin: owner
+    forked: author
 ```
 
 ## `github.sourcery_branch` <a name="github.sourcery_branch"></a>
