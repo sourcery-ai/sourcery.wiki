@@ -6,7 +6,7 @@ The second section then breaks this down per file, while the last section shows 
 
 ## Quality Score
 
-The quality score is a mark out of 10 for code quality. It is a blend of the complexity and method length metrics.
+The quality score is a percentage score for code quality. It is a blend of the other metrics.
 
 ## Complexity
 
@@ -31,6 +31,11 @@ An important way to reduce the complexity of your code is to reduce the amount o
 The method length metric is a measure of how long each method is on average. It is based on the number of nodes in the method's [Abstract Syntax Tree](https://en.wikipedia.org/wiki/Abstract_syntax_tree).
 
 It is better for methods to be concise and to do one thing, so this metric penalises overly long methods.
+
+## Working Memory
+
+The working memory metric is a measure of the number of variables that need to be kept in your working memory as you read through the code.
+
 
 ### How to improve it
 
