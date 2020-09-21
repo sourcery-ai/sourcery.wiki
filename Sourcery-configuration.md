@@ -80,13 +80,13 @@ metrics:
 ```
 
 ### `metrics.quality_threshold` <a name="metrics.quality_threshold"></a>
-Sourcery's code quality score is a mark out of 10 for the code quality of a method. If the metrics are enabled,
+Sourcery's code quality score is a percentage which shows the code quality of a method. If the metrics are enabled,
 methods with a score below this threshold will be shown as warnings in the Problems pane.
 
 ```yaml
 metrics:
   enabled: true
-  quality_threshold: 4.0
+  quality_threshold: 25.0
 ```
 
 ### `github.ignore_labels` <a name="github.ignore_labels"></a>
