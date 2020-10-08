@@ -20,3 +20,10 @@ Install the app and it will refactor all pull requests on your repo, branching o
 Install it here:
 - https://github.com/apps/sourcery-ai
 
+## Sourcery Command Line Interface
+
+The Sourcery CLI allow you the integrate Sourcery into your CI pipeline or use it as a pre-commit hook.
+
+- [[ Command Line Interface ]]
+
+It is currently only available for use with a Team subscription.
