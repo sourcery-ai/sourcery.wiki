@@ -22,7 +22,7 @@ def merge_nested_if(a, b):
         return c
 ```
 
-Here are some more examples of what Sourcery can do:
+Here are some more examples of what Sourcery can do. Copy them into your code editor to see what it suggests:
 
 ```python
 def list_comprehension(list, filter, func):
