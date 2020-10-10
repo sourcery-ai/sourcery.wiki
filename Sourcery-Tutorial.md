@@ -115,9 +115,8 @@ Just hover over the line where a function is defined
 to get a view of its complexity, length, working memory usage and 
 the overall quality score.
 
-These metrics can be switched off in the Sourcery VS Code configuration.
-Search for `sourcery` in the settings and switch off the 
-'Sourcery Metrics Enabled` checkbox.
+These metrics can be switched off in the Sourcery configuration
+for VS Code and PyCharm.
 
 Here's an intentionally low quality function which is flagged as a warning:
 
