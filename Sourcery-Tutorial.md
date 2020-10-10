@@ -163,7 +163,7 @@ at 25% by default. This can be altered on a project-by-project basis.
 Just add the config below to your `.sourcery.yaml` file.
 
 ```
-# Code Metrics configuration - VS Code extension (beta)
+# Code Metrics configuration
 metrics:
   # These are shown at the method level when hovering the mouse
   # over the method name.
