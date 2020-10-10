@@ -88,7 +88,7 @@ suggestions.
 You can also turn off refactorings globally through adding a `.sourcery.yaml` 
 file to the root of your project using the following settings:
 
-"""
+```
 # Refactoring config
 refactor:
   # Refactoring ids to skip
@@ -96,7 +96,7 @@ refactor:
   # These refactorings will never be suggested by Sourcery
   skip:
     - use-any
-"""
+```
 
 Sourcery will not make a refactoring if it would mean removing a comment.
 Remove the comment in the method below to see what happens!
@@ -163,7 +163,7 @@ The threshold at which a low quality score shows up as a warning is set
 at 25% by default. This can be altered on a project-by-project basis.
 Just add the config below to your `.sourcery.yaml` file.
 
-"""
+```
 # Code Metrics configuration - VS Code extension (beta)
 metrics:
   # These are shown at the method level when hovering the mouse
@@ -175,6 +175,5 @@ metrics:
   # as warnings. The default threshold is 25.0
   #
   quality_threshold: 25.0
-"""
-
+```
 
