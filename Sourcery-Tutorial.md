@@ -1,5 +1,3 @@
-# Sourcery Tutorial
-
 To check Sourcery is working, copy the code below into your editor then look for the underlined 
 `if a:` in the function below.
 If you hover over it you should see a diff, with Sourcery suggesting the 
