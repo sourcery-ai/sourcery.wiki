@@ -1,27 +1,30 @@
 # Sourcery Tutorial
 
-Copy the below into a Python file to learn more about Sourcery:
+To check Sourcery is working, copy the code below into your editor then look for the underlined 
+`if a:` in the function below.
+If you hover over it you should see a diff, with Sourcery suggesting the 
+`merge-nested-ifs` refactoring. All of the suggestions Sourcery has found 
+will also appear in the Problems pane.
 
-# To check Sourcery is working, save this file and then look for the underlined 
-# `if a:` in the function below.
-# If you hover over it you should see a diff, with Sourcery suggesting the 
-# `merge-nested-ifs` refactoring. All of the suggestions Sourcery has found 
-# will also appear in the Problems pane.
-
+```python
 def merge_nested_if(a, b):
     if a:
         if b:
             return c
+```
 
-# If you take the quick fix action to `merge nested if conditions` suggested 
-# on the code above you should end up with the code below:
+If you take the quick fix action to `merge nested if conditions` suggested 
+on the code above you should end up with the code below:
 
+```python
 def merge_nested_if(a, b):
     if a and b:
         return c
+```
 
+Here are some more examples of what Sourcery can do:
 
-# Here are some more examples of what Sourcery can do:
+```python
 def list_comprehension(list, filter, func):
     new_list = list()
     for i in list:
@@ -47,9 +50,11 @@ def dictionary_get():
     data = ""
     if "message" in dictionary:
         data = dictionary["message"]
+```
 
+And here Sourcery is chaining together several changes to make a larger one
 
-# And here Sourcery is chaining together several changes to make a larger one
+```python
 def enable_local(self, opt):
   if opt == ECHO:
     return True
@@ -64,22 +69,24 @@ def __getstate__(self):
   state['min'] = self.min
   state['max'] = self.max
   return state
+```
 
+This method has been commented to skip a specific refactoring.
+If you remove the comment Sourcery will suggest the `use-any` refactoring.
 
-# This method has been commented to skip a specific refactoring.
-# If you remove the comment Sourcery will suggest the `use-any` refactoring.
-
+```
 def convert_to_any(): # sourcery skip: use-any
     found = False
     for thing in things:
         if do_something_serious(thing):
             found = True
             break
+```
 
-# There are quick fix actions to skip the specific suggestions or all 
-# suggestions.
-# You can also turn off refactorings globally through adding a `.sourcery.yaml` 
-# file to the root of your project using the following settings:
+There are quick fix actions to skip the specific suggestions or all 
+suggestions.
+You can also turn off refactorings globally through adding a `.sourcery.yaml` 
+file to the root of your project using the following settings:
 
 """
 # Refactoring config
@@ -91,27 +98,30 @@ refactor:
     - use-any
 """
 
-# Sourcery will not make a refactoring if it would mean removing a comment.
-# Remove the comment in the method below to see what happens!
+Sourcery will not make a refactoring if it would mean removing a comment.
+Remove the comment in the method below to see what happens!
+```
 def count_sheeps(arrayOfSheeps):
   num_of_sheep = 0 # Remove this comment!
   for i in range(len(arrayOfSheeps)):
     if arrayOfSheeps[i] == True:
       num_of_sheep += 1
   return num_of_sheep
+```
 
-# We also have a new feature to show code metrics right in the IDE
+We also have a new feature to show code metrics right in the IDE
 
-# Just hover over the line where a function is defined
-# to get a view of its complexity, length, working memory usage and 
-# the overall quaility score.
+Just hover over the line where a function is defined
+to get a view of its complexity, length, working memory usage and 
+the overall quality score.
 
-# These metrics can be switched off in the Sourcery VS Code configuration.
-# Search for `sourcery` in the settings and switch off the 
-# 'Sourcery Metrics Enabled` checkbox.
+These metrics can be switched off in the Sourcery VS Code configuration.
+Search for `sourcery` in the settings and switch off the 
+'Sourcery Metrics Enabled` checkbox.
 
-# Here's an intentionally low quality function which is flagged as a warning:
+Here's an intentionally low quality function which is flagged as a warning:
 
+```
 def example_function(condition, other_condition, third_condition, delimiter, extra_var):
     if condition:
         if other_condition and third_condition:
@@ -147,11 +157,11 @@ def example_function(condition, other_condition, third_condition, delimiter, ext
                             yield make_str(u) + delimiter + make_str(d)
                 seen.add(s)
     return Edges(seen, extra_var)
+```
 
-
-# The threshold at which a low quality score shows up as a warning is set
-# at 25% by default. This can be altered on a project-by-project basis.
-# Just add the config below to your `.sourcery.yaml` file.
+The threshold at which a low quality score shows up as a warning is set
+at 25% by default. This can be altered on a project-by-project basis.
+Just add the config below to your `.sourcery.yaml` file.
 
 """
 # Code Metrics configuration - VS Code extension (beta)
