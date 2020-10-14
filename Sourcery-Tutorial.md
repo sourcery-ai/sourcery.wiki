@@ -72,7 +72,7 @@ def __getstate__(self):
 This method has been commented to skip a specific refactoring.
 If you remove the comment Sourcery will suggest the `use-any` refactoring.
 
-```
+```python
 def convert_to_any(): # sourcery skip: use-any
     found = False
     for thing in things:
@@ -86,7 +86,7 @@ suggestions.
 You can also turn off refactorings globally through adding a `.sourcery.yaml` 
 file to the root of your project using the following settings:
 
-```
+```yaml
 # Refactoring config
 refactor:
   # Refactoring ids to skip
@@ -98,7 +98,7 @@ refactor:
 
 Sourcery will not make a refactoring if it would mean removing a comment.
 Remove the comment in the method below to see what happens!
-```
+```python
 def count_sheeps(arrayOfSheeps):
   num_of_sheep = 0 # Remove this comment!
   for i in range(len(arrayOfSheeps)):
@@ -118,7 +118,7 @@ for VS Code and PyCharm.
 
 Here's an intentionally low quality function which is flagged as a warning:
 
-```
+```python
 def example_function(condition, other_condition, third_condition, delimiter, extra_var):
     if condition:
         if other_condition and third_condition:
@@ -160,7 +160,7 @@ The threshold at which a low quality score shows up as a warning is set
 at 25% by default. This can be altered on a project-by-project basis.
 Just add the config below to your `.sourcery.yaml` file.
 
-```
+```yaml
 # Code Metrics configuration
 metrics:
   # These are shown at the method level when hovering the mouse
