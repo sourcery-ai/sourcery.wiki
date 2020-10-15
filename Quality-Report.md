@@ -6,7 +6,7 @@ The second section then breaks this down per file, while the last section shows 
 
 ## Quality Score
 
-The quality score is a percentage score for code quality. It is a blend of the other metrics.
+The quality score is a percentage score for code quality. It is a calibrated and scaled blend of the complexity, length and working memory metrics.
 
 ## Complexity
 
