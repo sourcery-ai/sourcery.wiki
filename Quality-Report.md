@@ -36,8 +36,11 @@ It is better for methods to be concise and to do one thing, so this metric penal
 
 The working memory metric is a measure of the number of variables that need to be kept in your working memory as you read through the code.
 
+See [here](https://sourcery.ai/blog/working-memory/) for a full description of the metric.
 
 ### How to improve it
 
 The primary way to improve code that scores poorly on this metric is to break up large functions into smaller ones.
 You can take a look at our blog post [here](https://sourcery.ai/blog/five-refactoring-tips/) for a practical example of how to do this.
+
+Other ways are to extract complex conditional tests into variables or functions.
