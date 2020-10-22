@@ -6,6 +6,7 @@ Sourcery via IDE works as an AI-powered coding assistant which helps you write b
 
 - [[PyCharm Usage]]
 - [[VS Code Usage]]
+- [[Vim Usage]]
 
 Get it here:
 - https://sourcery.ai/download/
