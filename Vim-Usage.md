@@ -5,7 +5,7 @@
 `which sourcery`.
 3. Sign up for Sourcery on the website and get your token.
 4. In Vim, run `:CocConfig` and this to your settings:
-```json
+```jsonnet
 {
     "languageserver": {
         "sourcery": {
@@ -22,9 +22,10 @@
                 "editor_version": "vim"
             },
             "settings": {
-              "sourcery": {
-                "metricsEnabled": true
-              }
+                "sourcery": {
+                    "token": "<Your Token Here>",  # This will not be needed as a duplicate soon
+                    "metricsEnabled": true
+                }
             }
         }
     }
