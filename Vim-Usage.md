@@ -43,7 +43,7 @@ Sourcery scans the currently open Python file. If it finds improvements in your 
 When on a suggestion line, you can run `:call CocAction('doHover')` to view a description of the refactoring along with a diff. Then you can run `:CocFix` to either make the suggested change or to disable it.
 
 The extension can also show you inline code metrics, giving you an instant view of your code quality.
-Run `call CocAction('doHover')` on a function's definition to get an instant view of its code quality, and
+Run `:call CocAction('doHover')` on a function's definition to get an instant view of its code quality, and
 functions with very low quality will additionally be highlighted as warnings.
 
 See the [[Sourcery Tutorial]] for more detailed info.
