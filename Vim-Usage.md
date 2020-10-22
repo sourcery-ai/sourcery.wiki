@@ -1,7 +1,8 @@
 ## Installation
 
 1. Install the [coc.nvim](https://github.com/neoclide/coc.nvim#quick-start) LSP client for Vim/Neovim.
-2. Install the [sourcery-cli](https://pypi.org/project/sourcery-cli/) pypi package `pip install --user sourcery-cli`. Note down the full command path with `which sourcery`.
+2. Install the [sourcery-cli](https://pypi.org/project/sourcery-cli/) pypi package `pip install --user sourcery-cli`. Note down the full command path with\
+`which sourcery`.
 3. Sign up for Sourcery on the website and get your token.
 4. In Vim, run `:CocConfig` and this to your settings:
 ```json
