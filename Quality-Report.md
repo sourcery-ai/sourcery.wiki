@@ -4,6 +4,11 @@ The first section shows the quality score, complexity and method length averaged
 
 The second section then breaks this down per file, while the last section shows up to five individual methods that have the lowest quality score.
 
+# Code Metrics
+
+These metrics are shown in the quality report and also in the IDE when hovering over a method name. They can be switched off in the IDE
+in the Sourcery settings.
+
 ## Quality Score
 
 The quality score is a percentage score for code quality. It is a calibrated and scaled blend of the complexity, length and working memory metrics.
