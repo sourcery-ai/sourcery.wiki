@@ -67,14 +67,6 @@ refactor:
 
 It is also possible to skip refactorings in the code using [[skip comments|Skipping refactorings#skip-comments]].
 
-### `metrics.enabled` <a name="metrics.enabled"></a>
-Whether to show code metrics in the PyCharm and VS Code extensions. When enabled you can hover over the definition of a method
-to view its quality score, cognitive complexity and method size.
-
-```yaml
-metrics:
-  enabled: true
-```
 
 ### `metrics.quality_threshold` <a name="metrics.quality_threshold"></a>
 Sourcery's code quality score is a percentage which shows the code quality of a method. If the metrics are enabled,
@@ -82,7 +74,6 @@ methods with a score below this threshold will be shown as warnings in the Probl
 
 ```yaml
 metrics:
-  enabled: true
   quality_threshold: 25.0
 ```
 
