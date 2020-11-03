@@ -13,8 +13,7 @@ refactor:
   skip: []
 
 metrics:
-  enabled: false
-  quality_threshold: 5.0
+  quality_threshold: 25.0
 
 github:
   labels: []
@@ -32,9 +31,7 @@ These change how refactoring works and apply to editor plugins and the GitHub Bo
 - [`refactor.skip`](#refactor.skip)
 
 ## Metrics options
-These configure how code metrics are displayed in the editor plugins. These are
-only available in VS Code at present.
-- [`metrics.enabled`](#metrics.enabled)
+These configure how code metrics are displayed in the editor plugins.
 - [`metrics.quality_threshold`](#metrics.quality_threshold)
 
 ## GitHub options
