@@ -23,7 +23,6 @@
             },
             "settings": {
                 "sourcery": {
-                    "token": "<Your Token Here>",  # This will not be needed as a duplicate soon
                     "metricsEnabled": true
                 }
             }
