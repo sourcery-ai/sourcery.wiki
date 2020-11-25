@@ -26,6 +26,8 @@ Please see [[skipping refactorings]] on how to do this. The VSCode extension als
 Just select `Sourcery - skip suggested refactorings` from the quick fix menu.
 
 ## How do I refactor my whole project?
-The Sourcery plugins can only currently refactor one file at a time.
+In VS Code right click on a folder in the Explorer and select "Scan with Sourcery". Sourcery will then analyse all files in that folder and suggest refactorings. Results will appear in the Problems window. 
 
-If you have the Sourcery [GitHub Bot](https://github.com/apps/sourcery-ai) installed you can request to refactor a whole repo from the sourcery website dashboard.
+Scanning multiple files with Sourcery requires a Sourcery [Pro subscription](https://sourcery.ai/pricing).
+
+If you have the Sourcery [GitHub Bot](https://github.com/apps/sourcery-ai) installed you can request to refactor a whole repo from the Sourcery website dashboard.
