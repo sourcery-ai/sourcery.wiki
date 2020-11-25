@@ -30,6 +30,6 @@ Please see [[skipping refactorings]] on how to do this. The PyCharm plugin has s
 ## How do I refactor my whole project?
 In PyCharm right click on a folder and select "Inspect Code...". Then choose Sourcery from the Inspection Profile dropdown and run the inspection. Results will appear in the "Inspection Results" window. 
 
-Scanning multiple files with Sourcery requires a Sourcery [Pro subscription] (https://sourcery.ai/pricing).
+Scanning multiple files with Sourcery requires a Sourcery [Pro subscription](https://sourcery.ai/pricing).
 
 If you have the Sourcery [GitHub Bot](https://github.com/apps/sourcery-ai) installed you can request to refactor a whole repo from the sourcery website dashboard.
