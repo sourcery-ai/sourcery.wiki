@@ -3,11 +3,11 @@ These are the refactorings currently available in Sourcery. If you hover over a 
 
 If you have any questions about any of these refactorings or have suggestions for new refactorings please [reach out to us](mailto: hello@sourcery.ai).
 
- **Augmented assign** <br>
+ **[Augmented assign](#augmented-assign)** <br>
  _Sourcery refactoring id:_ `aug-assign` <br>
  _Description:_ Replaces assignments with augmented assignments
 
- **Assign if expression** <br>
+ **[Assign if expression](#assign-if-expression)** <br>
  _Sourcery refactoring id:_ `assign-if-exp` <br>
  _Description:_ Replaces multiple if or else statements with an if expression
 
@@ -300,7 +300,7 @@ Calling function accepts any iterable for a generator can be passed directly ins
  _Sourcery refactoring id:_ `use-len` <br>
  _Description:_ Replaces 'sum()' functions in conditionals with 'len' functions where appropriate
 
- **Yield from** <br>
+ **[Yield from](#yield-from)** <br>
  _Sourcery refactoring id:_ `yield-from` <br>
  _Description:_ Replaces yields as part of for loops with a "yield from"
 
