@@ -3,15 +3,15 @@ These are the refactorings currently available in Sourcery. If you hover over a 
 
 If you have any questions about any of these refactorings or have suggestions for new refactorings please [reach out to us](mailto: hello@sourcery.ai).
 
- **[Augmented assign](#augmented-assign)** <br>
+ **<a name="aug-assign"></a>Augmented assign** <br>
  _Sourcery refactoring id:_ `aug-assign` <br>
  _Description:_ Replaces assignments with augmented assignments
 
- **[Assign if expression](#assign-if-expression)** <br>
+ **<a name="assign-if-exp"></a>Assign if expression** <br>
  _Sourcery refactoring id:_ `assign-if-exp` <br>
  _Description:_ Replaces multiple if or else statements with an if expression
 
- **Binary operator identity** <br>
+ **<a name="bin-op-identity"></a>Binary operator identity** <br>
  _Sourcery refactoring:_ `bin-op-identity` <br>
  _Description:_ Replaces binary ops between a value and itself with known identities:
   - `x | x` => `x`
