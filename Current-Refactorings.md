@@ -300,7 +300,7 @@ Calling function accepts any iterable for a generator can be passed directly ins
  _Sourcery refactoring id:_ `use-len` <br>
  _Description:_ Replaces 'sum()' functions in conditionals with 'len' functions where appropriate
 
- **[Yield from](#yield-from)** <br>
+ **<a name="yield-from"></a>[Yield from]** <br>
  _Sourcery refactoring id:_ `yield-from` <br>
  _Description:_ Replaces yields as part of for loops with a "yield from"
 
