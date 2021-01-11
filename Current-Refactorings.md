@@ -72,7 +72,7 @@ Calling function accepts any iterable for a generator can be passed directly ins
  _Description:_ Identifies duplicate sections of code in a function and extracts these into their own method <br>
  **Requires Sourcery Pro**
 
- **<a name"extract-method"></a>Extract method** <br>
+ **<a name="extract-method"></a>Extract method** <br>
  _Sourcery refactoring id:_ `extract-method` <br>
  _Description:_ Extracts complex pieces of functions into their own methods
 
