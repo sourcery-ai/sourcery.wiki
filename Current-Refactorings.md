@@ -270,7 +270,7 @@ Calling function accepts any iterable for a generator can be passed directly ins
 
  **<a name="swap-if-else-branches"></a>Swap if & else branches** <br>
  _Sourcery refactoring id:_ `swap-if-else-branches` <br>
- _Description:_ Swamps if and else branches of conditional sections of a function to reduce complexity
+ _Description:_ Swaps if and else branches of conditional sections of a function to reduce complexity
 
  **<a name="swap-nested-ifs"></a>Swap nested ifs** <br>
  _Sourcery refactoring id:_ `swap-nested-ifs` <br>
