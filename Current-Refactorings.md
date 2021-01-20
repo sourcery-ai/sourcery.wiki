@@ -1,7 +1,7 @@
 These are the refactorings currently available in Sourcery. If you hover over a Sourcery refactoring proposal in your IDE or look at a Sourcery comment in GitHub you can see the Sourcery Refactoring ID for all of the refactorings being proposed in that change. If you want to disable any of the refactorings in a specific function add in the comment #sourcery-skip followed by the refactoring id or to skip it across your whole project add it into the refactor skips section of your [Sourcery config file
 ](https://github.com/sourcery-ai/sourcery/wiki/Sourcery-configuration#ignore).
 
-If you have any questions about any of these refactorings or have suggestions for new refactorings please [reach out to us](mailto: hello@sourcery.ai).
+If you have any questions about any of these refactorings or have suggestions for new refactorings please [reach out to us](mailto:hello@sourcery.ai).
 
  **<a name="aug-assign"></a>Augmented assign** <br>
  _Sourcery refactoring id:_ `aug-assign` <br>
