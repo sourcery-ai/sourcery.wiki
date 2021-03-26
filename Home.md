@@ -8,6 +8,7 @@ Sourcery via IDE works as an AI-powered coding assistant which helps you write b
 - [[Sublime Usage]]
 - [[VS Code Usage]]
 - [[Vim Usage]]
+- [[Emacs Usage]]
 
 Get it here:
 - https://sourcery.ai/download/
