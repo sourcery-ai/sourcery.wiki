@@ -107,7 +107,7 @@ def count_sheeps(arrayOfSheeps):
   return num_of_sheep
 ```
 
-We also have a new feature to show code metrics right in the IDE
+We also show code metrics right in the IDE
 
 Just hover over the line where a function is defined
 to get a view of its complexity, length, working memory usage and 
