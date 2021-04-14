@@ -2,11 +2,12 @@
 
 Sourcery is an integration for your IDE or GitHub that suggests refactoring improvements to help make your code more readable and generally higher quality. 
 
-Sourcery works in the background while you code, reviewing the files you work on and gives you clear refactoring suggestions.
-
 It is currently available for Python.
 
 ## Sourcery for your IDE
+
+The Sourcery plugin works in the background while you code, reviewing the files you work on and gives you clear refactoring suggestions.
+
 
 - [[PyCharm Usage]]
 - [[VS Code Usage]]
