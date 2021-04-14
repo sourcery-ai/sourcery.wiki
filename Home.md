@@ -26,4 +26,8 @@ The Sourcery CLI allow you the integrate Sourcery into your CI pipeline or use i
 
 It is currently only available for use with a Team subscription.
 
-# [[Current Refactorings]]
+# Sourcery Refactorings
+
+Here are Sourcery's current refactorings, with explanations and code snippets.
+
+- [[Current Refactorings]]
