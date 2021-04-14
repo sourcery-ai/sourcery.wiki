@@ -1,19 +1,23 @@
-Sourcery refactors Python using AI. It is available as a GitHub App and as a IDE plugin
+## What is Sourcery?
 
-## Sourcery IDE Plugins
+Sourcery is an integration for your IDE or GitHub that suggests refactoring improvements to help make your code more readable and generally higher quality. 
 
-Sourcery via IDE works as an AI-powered coding assistant which helps you write better Python code faster. It works by providing refactoring suggestions on the fly that you can instantly integrate into your code.
+Sourcery works in the background while you code, reviewing the files you work on and gives you clear refactoring suggestions.
+
+It is currently available for Python.
+
+## Sourcery for your IDE
 
 - [[PyCharm Usage]]
-- [[Sublime Usage]]
 - [[VS Code Usage]]
+- [[Sublime Usage]]
 - [[Vim Usage]]
 - [[Emacs Usage]]
 
 Get it here:
 - https://sourcery.ai/download/
 
-## Sourcery GitHub App
+## Sourcery for GitHub
 
 The Sourcery GitHub app gives you the power of Sourcery for your whole team.
 Install the app and it will refactor all pull requests on your repo, branching off new PRs that can be merged in straight away.
@@ -30,3 +34,9 @@ The Sourcery CLI allow you the integrate Sourcery into your CI pipeline or use i
 - [[ Command Line Interface ]]
 
 It is currently only available for use with a Team subscription.
+
+## Sourcery Refactorings
+
+Here are all of Sourcery's current refactorings, with explanations and code snippets.
+
+[[Current Refactorings]]
