@@ -1444,8 +1444,29 @@ In this case the call to `keys()` is unnecessary, since the default behaviour wh
 iterating over a dictionary is to iterate over the keys.
 
 The code is now slightly cleaner and easier to read, and avoiding a function call will
-yield a (small) performance improvment.
+yield a (small) performance improvement.
 
+## <a name="remove-none-from-default-get"></a>Remove none from default get
+#### Sourcery refactoring id: `remove-none-from-default-get`
+#### Description:
+Replace `dict.get(x, None)` with `dict.get(x)`
+
+#### Before:
+```python
+hats = {"bowler": Bowler(), "sombrero": Sombrero()}
+fedora = hats.get("fedora", None)
+```
+#### After:
+```python
+hats = {"bowler": Bowler(), "sombrero": Sombrero()}
+fedora = hats.get("fedora")
+```
+#### Explanation:
+
+When using a dictionary's `get` method you can specify a default to return if
+the key is not found. This defaults to `None`, so it is unnecessary to specify
+`None` if this is the required behaviour. Removing the unnecessary argument
+makes the code slightly shorter and clearer.
 
  ## <a name="remove-pass-body"></a>Remove pass from body
  #### Sourcery refactoring id: `remove-pass-body`
@@ -1593,6 +1614,26 @@ an `else` which only contains `pass` can be safely removed. Making these changes
 shortens the code, and the reader doesn't have to consider and deal with the
 unnecessary `pass` statements.
 
+## <a name="remove-unit-step-from-range"></a>Remove unit step from range
+#### Sourcery refactoring id: `remove-unit-step-from-range`
+#### Description:
+Replace `range(x, y, 1)` with `range(x, y)`
+
+#### Before:
+```python
+for i in range(y, len(x), 1):
+    do_t()
+```
+#### After:
+```python
+for i in range(y, len(x)):
+    do_t()
+```
+#### Explanation:
+
+The default `step` value for a call to `range()` is `1`, so it is unnecessary
+to explicitly define it. This refactoring removes this argument, slightly
+shortening the code.
 
  ## <a name="remove-unnecessary-else"></a>Remove unnecessary else
  #### Sourcery refactoring id: `remove-unnecessary-else`
