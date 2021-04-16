@@ -8,9 +8,9 @@ It is currently available for Python.
 
 Sourcery via IDE works in the background while you code, reviewing the files you work on and gives you clear refactoring suggestions.
 
+- [[VS Code]]
 - [[PyCharm Usage]]
 - [[Sublime Usage]]
-- [[VS Code Usage]]
 - [[Vim Usage]]
 - [[Emacs Usage]]
 
