@@ -33,7 +33,7 @@ To accept a suggestion you can:
 
 - Press the quickfix shortcut (typically `Ctrl .` or `Cmd .`) when you have selected the underlined line and then choose to apply the refactoring
 - Click on the lightbulb icon next to the underlined line and then select to accept the refactoring
-- Click into the Problems menu, right click on the suggested refactoring, and select the suggested change.
+- Open the Problems pane, right click on the suggested refactoring, and select the suggested change.
 
 ![Accept refactoring](images/Sourcery_3_Ways_to_Refactor_VS_Code.gif)
 
@@ -46,7 +46,7 @@ To accept a suggestion you can:
 
 - Press the quickfix shortcut (typically `Ctrl .` or `Cmd .`) when you have selected the underlined line and then choose to apply the refactoring
 - Click on the lightbulb icon next to the underlined line and then select to accept the refactoring
-- Click into the Problems menu, right click on the suggested refactoring, and select the suggested change.
+- Open the Problems pane, right click on the suggested refactoring, and select the suggested change.
 
 ![Accept refactoring](images/Sourcery_3_Ways_to_Refactor_VS_Code.gif)
 
@@ -73,7 +73,8 @@ To see the metrics for any function, simply hover your mouse of the line definin
 
 ![Quality metrics](images/Sourcery_Metrics_VS_Code.gif)
 
-Sourcery will also automatically flag functions with too low of an overall quality score in the Sourcery window. By default this is set for functions with a quality score under 25%, but you **can configure this**.
+Sourcery will also automatically flag functions with too low of an overall quality score. 
+By default this is set for functions with a quality score under 25%, but you [can configure this](Sourcery Configuration).
 
 ### Skip a Suggestion
 
@@ -97,7 +98,7 @@ You can have Sourcery review multiple files, a folder, or an entire project at o
 
 - Right click on the folder or file you're interested in.
 - Hover over the Sourcery menu item and select "Scan with Sourcery"
-- Suggestions will appear in the Problems window
+- Suggestions will appear in the Problems pane
 
 ![Quality metrics](images/Sourcery_Full_Project_Scan_VS_Code.gif)
 
@@ -111,9 +112,9 @@ Sourcery will automatically detect opportunities for repeated or nearly repeated
 
 Sourcery can help you find duplicate sections of code across your project.
 
-- Right click on a folder in the Explorer window
+- Right click on files or folders in the Explorer window
 - Hover over the Sourcery menu item and select "Detect clones"
-- A list of duplicate and near duplicate sections of code will appear in the Problems window.
+- A list of duplicate and near duplicate sections of code will appear in the Problems pane.
 
 # [[Sourcery configuration]]
 # [[FAQ]]
