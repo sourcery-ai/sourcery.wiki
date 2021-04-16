@@ -79,12 +79,13 @@
 
         Sometimes you might see a Sourcery suggestion you don't want to accept. You can ignore these suggestions in one of three ways:
 
-        - Add a comment `#sourcery-skip` to a function to skip all reactorings for that function
-        - Add a comment `#sourcery-skip <refactoring-id>` to a function to skip the specific refactoring in that function. A full list of refactorings and their IDs are available **here**.
+        - Add a comment `# sourcery skip` to a function to skip all reactorings for that function
+        - Add a comment `# sourcery skip: <refactoring-id>` to a function to skip the specific refactoring in that function. A full list of refactorings and their IDs are available at  [[Current Refactorings]].
         - Select `Skip Suggested Refactoring` from the drop down menu when you press the quickfix shortcut or click on the lightbulb icon.
 
-        ![Quality metrics](images/Sourcery_Skip_VS_Code.gif)
+        ![Skip a suggestion](images/Sourcery_Skip_VS_Code.gif)
 
+        You can also configure Sourcery to never suggest a particular refactoring. For details see the [[Sourcery Configuration]] page.
 - Advanced Usage
 
     There are more advanced ways you can improve your code with a **Sourcery Pro** or **Sourcery Team** subscription:
