@@ -37,7 +37,6 @@ To accept a suggestion you can:
 
 ![Accept refactoring](images/Sourcery_3_Ways_to_Refactor_VS_Code.gif)
 
-If you aren't immediately seeing refactorings in a file you're working on you can also try out our **Sourcery Demo File** to see examples of the different things Sourcery can do and to get used to working with Sourcery.
 
 # How To
 
