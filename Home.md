@@ -10,7 +10,7 @@ Sourcery via IDE works in the background while you code, reviewing the files you
 
 - [[VS Code]]
 - [[PyCharm]]
-- [[Sublime Usage]]
+- [[Sublime]]
 - [[Vim Usage]]
 - [[Emacs Usage]]
 
@@ -18,7 +18,7 @@ Sourcery via IDE works in the background while you code, reviewing the files you
 
 The Sourcery GitHub app gives you the power of Sourcery for your whole team. Install the app and it will refactor all pull requests on your repo, branching off new PRs that can be merged in straight away.
 
-- [[GitHub App Usage]]
+- [[GitHub]]
 
 # Sourcery Command Line Interface
 
