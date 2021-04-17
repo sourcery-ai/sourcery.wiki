@@ -11,7 +11,7 @@ Sourcery via IDE works in the background while you code, reviewing the files you
 - [[VS Code]]
 - [[PyCharm]]
 - [[Sublime]]
-- [[Vim Usage]]
+- [[Vim]]
 - [[Emacs Usage]]
 
 # Sourcery GitHub App
