@@ -12,7 +12,7 @@ Sourcery via IDE works in the background while you code, reviewing the files you
 - [[PyCharm]]
 - [[Sublime]]
 - [[Vim]]
-- [[Emacs Usage]]
+- [[Emacs]]
 
 # Sourcery GitHub App
 
