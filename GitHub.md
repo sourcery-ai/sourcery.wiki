@@ -1,8 +1,5 @@
 # Installation
 
-### New Users - Creating Your Sourcery Account
-
-If this is your first time using Sourcery you'll need to set up a Sourcery account. You can create an account with your GitHub account, Google account, or your email address.
 
 ### Installation
 
@@ -53,6 +50,7 @@ Sourcery provides quality metrics on every Sourcery PR. Scroll to the bottom of 
 - **Working Memory**
 - **Overall Quality**
 
+Sourcery will comment on each pull request scanned with a [[Quality Report]]. This details whether the pull request has increased or decreased code quality in the affected files, and gives a breakdown per file. It also shows up to five functions in these files that have a low quality score, and our recommendations for improving them. Please see the [[Quality Report]] page for more details on the metrics used and how we calculate the quality score.
 
 
 # [[Sourcery configuration]]
