@@ -55,7 +55,7 @@ To accept the suggestion press `super+.` and select the option to accept the cha
 
 ### Accept a Suggestion
 
-To accept the suggestion press super+. and select the option to accept the change.
+To accept the suggestion press `super+.` and select the option to accept the change.
 
 ### Disable Sourcery on a File or Path
 
@@ -78,14 +78,13 @@ Sourcery gives every one of your functions a quality score on 4 different metric
 
 To see the metrics for any function, simply hover your mouse of the line defining the function and the Sourcery metrics will pop up. Each metric will have a numeric score, along with a quick qualitative guide ranging from bad to excellent.
 
-![Quality metrics](images/Sourcery_Metrics_VS_Code.gif)
 
 Sourcery will also automatically flag functions with too low of an overall quality score. 
 By default this is set for functions with a quality score under 25%, but you [can configure this](Sourcery Configuration).
 
 ### Skip a Suggestion
 
-Sometimes you might see a Sourcery suggestion you don't want to accept. You can ignore these suggestions by pressing super+. and select the option to skip the change.
+Sometimes you might see a Sourcery suggestion you don't want to accept. You can ignore these suggestions by pressing `super+.` and select the option to skip the change.
 
 You can also configure Sourcery to never suggest a particular refactoring. For details see the [[Sourcery Configuration]] page.
 
