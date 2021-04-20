@@ -100,13 +100,13 @@ You can have Sourcery review multiple files, a folder, or an entire project at o
 - Hover over the Sourcery menu item and select "Scan with Sourcery"
 - Suggestions will appear in the Problems pane
 
-![Quality metrics](images/Sourcery_Full_Project_Scan_VS_Code.gif)
+![Full project scan](images/Sourcery_Full_Project_Scan_VS_Code.gif)
 
 ### Method Extraction
 
 Sourcery will automatically detect opportunities for repeated or nearly repeated sections of code within a function to be extracted out into their own methods. When these refactorings are suggested the new methods will be given a generic name based on the function it was extracted from and you can easily rename it.
 
-![Quality metrics](images/Sourcery_Extract_Method_VS_Code.gif)
+![Method extraction](images/Sourcery_Extract_Method_VS_Code.gif)
 
 ### Duplicate Code Detection (Beta)
 
@@ -115,6 +115,8 @@ Sourcery can help you find duplicate sections of code across your project.
 - Right click on files or folders in the Explorer window
 - Hover over the Sourcery menu item and select "Detect clones"
 - A list of duplicate and near duplicate sections of code will appear in the Problems pane.
+
+![Detect clones](images/Sourcery_Duplicates_VS_Code.gif)
 
 # [[Sourcery configuration]]
 # [[FAQ]]
