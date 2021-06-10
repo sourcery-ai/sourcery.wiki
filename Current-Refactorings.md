@@ -143,6 +143,28 @@ comprehensions.
 Using the comprehensions rather than the methods is slightly shorter, and the
 dictionary comprehension in particular is easier to read in comprehension form.
 
+## <a name="collection=into=set"></a>Collection into Set
+#### Sourcery refactoring id: `collection-into-set`
+#### Description:
+Use set when checking membership of a collection of literals
+
+#### Before:
+```python
+if currency in ['EUR', 'USD']:
+    take_payment()
+```
+#### After:
+```python
+if currency in {'EUR', 'USD'}:
+    take_payment()
+```
+#### Explanation:
+
+When checking if a variable is one of a collection of literals it is both
+more natural and more performant to use a `set` rather than a `list` or
+`tuple` to define that collection. Note that this can only be done
+where Sourcery can ascertain that the value being checked is of a 
+hashable type.
 
  ## <a name="comprehension-to-generator"></a>Comprehension to generator
  #### Sourcery refactoring id: `comprehension-to-generator`
@@ -814,6 +836,43 @@ less readable. Sourcery will only inline variables where doing so allows
 further readability changes to be made, such as converting a loop into
 a list comprehension.
 
+ ## <a name="flatten-nested-try"></a>Flatten Nested Try
+ #### Sourcery refactoring id: `flatten-nested-try`
+ #### Description:
+ Merge nested try-statement into a single try
+
+#### Before:
+```python
+def testConnection(db, credentials):
+    try:
+        try:
+            db.connect(credentials)
+        except InvalidCredentials:
+            return 'Check your credentials'
+        except ConnectionError:
+            return 'Error while trying to connect'
+    finally:
+        print('Connection attempt finished')
+    return 'Connection Successful'
+```
+#### After:
+```python
+def testConnection(db, credentials):
+    try:
+        db.connect(credentials)
+    except InvalidCredentials:
+        return 'Check your credentials'
+    except ConnectionError:
+        return 'Error while trying to connect'
+    finally:
+        print('Connection attempt finished')
+    return 'Connection Successful'
+```
+#### Explanation:
+
+Flattening try-except statements nested within a try-finally generates equivalent code that is easier to
+read and expand upon.
+
  ## <a name="for-index-replacement"></a>Index range replacement
  #### Sourcery refactoring id: `for-index-replacement`
  #### Description:
@@ -1476,6 +1535,37 @@ It works because the left-hand side is evaluated first. If it evaluates to `True
 will be set to this and the right-hand side will not be evaluated. If it evaluates to `False` the
 right-hand side will be evaluated and `currency` will be set to `DEFAULT_CURRENCY`.
 
+## <a name="reintroduce-else"></a>Reintroduce else
+#### Sourcery refactoring id: `reintroduce-else`
+#### Description:
+Lift code into `else` after break in control flow
+
+#### Before:
+```python
+summer_hats = []
+for hat in hats:
+    if hat in WINTER_HATS:
+        continue
+    summer_hats.append(hat)
+```
+#### After:
+```python
+summer_hats = []
+for hat in hats:
+    if hat in WINTER_HATS:
+        continue
+    else:
+        summer_hats.append(hat)
+```
+#### Explanation:
+
+Where the body of an `if` statement ends with a break in the control flow,
+such as a `continue`, `return` or `raise`, the subsequent statements can be
+lifted into the `else` clause. On its own this change does not improve the
+code, so Sourcery will only suggest it where it unlocks furher improvements.
+In the example above once the code has been lifted into the `else` the
+conditional can be inverted and the `continue` removed, which then lets
+the `for` loop be converted into a list comprehension.
 
  ## <a name="remove-dict-keys"></a>Remove dictionary keys
  #### Sourcery refactoring id: `remove-dict-keys`
@@ -1501,6 +1591,28 @@ iterating over a dictionary is to iterate over the keys.
 
 The code is now slightly cleaner and easier to read, and avoiding a function call will
 yield a (small) performance improvement.
+
+ ## <a name="remove-duplicate-key"></a>Remove Duplicate Key
+ #### Sourcery refactoring id: `remove-duplicate-key`
+ #### Description:
+ Remove duplicate keys in declaration of sets and dicts
+
+#### Before:
+```python
+addresses = {*address_list1, *address_list2, *address_list1}
+```
+#### After:
+```python
+addresses = {*address_list2, *address_list1}
+```
+#### Explanation:
+
+Keys of Sets and Dictionaries must be unique. Hence, repeated keys are redundant
+and can be removed from the declaration to increase the conciseness and clarity of the code.
+
+For dictionaries that have repeated keys with differing values (i.e. `{key1: 'some_value', key1: 'another_value'}`),
+Sourcery will only remove the key-value pairs that would be removed at run time.
+
 
 ## <a name="remove-none-from-default-get"></a>Remove none from default get
 #### Sourcery refactoring id: `remove-none-from-default-get`
@@ -1597,6 +1709,13 @@ for i in mylist:
     if i != 2:
         mylist2.append(i)
 ```
+
+#### Explanation:
+
+If a `continue` is not followed by any other statements in a `for` or `while`
+loop then it is not necessary, so can be removed. Removing unnecessary lines
+declutters the code and makes it easier to understand.
+This refactoring will only be triggered if it unlocks further improvements.
 
  ## <a name="remove-redundant-except-handler"></a>Remove redundant exception handlers
  #### Sourcery refactoring id: `remove-redundant-except-handler`
