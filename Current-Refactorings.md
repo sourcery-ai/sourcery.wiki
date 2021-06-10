@@ -1589,12 +1589,14 @@ for i in mylist:
     else:
         continue
 ```
+
 #### After:
 ```python
 mylist2 = []
 for i in mylist:
     if i != 2:
         mylist2.append(i)
+```
 
  ## <a name="remove-redundant-except-handler"></a>Remove redundant exception handlers
  #### Sourcery refactoring id: `remove-redundant-except-handler`
