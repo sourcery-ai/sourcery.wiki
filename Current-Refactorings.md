@@ -789,6 +789,31 @@ variable represents. In the case where you're returning it from a function, the 
 there to tell you what the result is - in the example above it's the state attributes, and the `state_attr` name
 wasn't providing any extra information.
 
+## <a name="inline-variable"></a>Inline variable
+#### Sourcery refactoring id: `inline-variable`
+#### Description:
+Inline variable that is only used once
+
+#### Before:
+```python
+thelist = []
+for i in range(10):
+    k = i ** 2
+    thelist.append(k)
+```
+#### After:
+```python
+thelist = []
+for i in range(10):
+    thelist.append(i ** 2)
+```
+#### Explanation:
+
+Inlining variable can help to streamline the code, but can also make it
+less readable. Sourcery will only inline variables where doing so allows
+further readability changes to be made, such as converting a loop into
+a list comprehension.
+
  ## <a name="for-index-replacement"></a>Index range replacement
  #### Sourcery refactoring id: `for-index-replacement`
  #### Description:
@@ -1122,6 +1147,37 @@ chain. This refactoring combines such blocks.
 Now if we need to change the `process_standard_payment(payment)` line we can
 do it in one place instead of two. This becomes even more important if these blocks
 involve multiple lines.
+
+## <a name="merge-else-if-into-elif"></a>Merge Else If Into Elif
+#### Sourcery refactoring id: `merge-else-if-into-elif`
+#### Description:
+Merge else clause's nested if statement into elif
+
+#### Before:
+```python
+def interpret_response(response):
+    if response.status == '200':
+        return response.data
+    else:
+        if response.status == '404':
+            return 'Not Found'
+        else:
+            return 'Error'
+```
+#### After:
+```python
+def interpret_response(response):
+    if response.status == '200':
+        return response.data
+    elif response.status == '404':
+        return 'Not Found'
+    else:
+        return 'Error'
+```
+#### Explanation:
+
+Flattening if statements nested within else clauses generates code that is easier to
+read and expand upon.
 
  ## <a name="merge-is-instance"></a>Merge is instance
  #### Sourcery refactoring id: `merge-is-instance`
@@ -1519,6 +1575,26 @@ Reducing the number of branches in a conditional reduces the mental load of
 reading and understanding it considerably. This simplification can be made
 where an empty `elif` branch is immediately followed by the `else`.
 
+## <a name="remove-redundant-continue"></a>Remove redundant continue
+#### Sourcery refactoring id: `remove-redundant-continue`
+#### Description:
+Remove redundant `continue` statement
+
+#### Before:
+```python
+mylist2 = []
+for i in mylist:
+    if i != 2:
+        mylist2.append(i)
+    else:
+        continue
+```
+#### After:
+```python
+mylist2 = []
+for i in mylist:
+    if i != 2:
+        mylist2.append(i)
 
  ## <a name="remove-redundant-except-handler"></a>Remove redundant exception handlers
  #### Sourcery refactoring id: `remove-redundant-except-handler`
@@ -2100,6 +2176,28 @@ if b:
 This refactoring identity will not improve code quality on its own, but can
 be part of a series of steps that will improve quality. Sourcery will only
 suggest this refactoring where it unlocks further improvements.
+
+## <a name="swap-variable"></a>Swap Variable
+#### Sourcery refactoring id: `swap-variable`
+#### Description:
+Swap variable values with tuple assignment
+
+#### Before:
+```python
+temp = a
+a = b
+b = temp
+```
+#### After:
+```python
+a, b = b, a
+```
+#### Explanation:
+
+When trying to swap the values held by two variables, we may avoid using an extra
+temporary variable unnecessarily by employing Python's tuple assignment.
+As a consequence of this refactoring, the code is not only more concise but also
+reflects its intention more clearly.
 
  ## <a name="switch"></a>Switch
  #### Sourcery refactoring id: `switch`
