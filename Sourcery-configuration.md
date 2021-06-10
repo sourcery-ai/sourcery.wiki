@@ -15,6 +15,11 @@ refactor:
 metrics:
   quality_threshold: 25.0
 
+clone_detection:
+  min_lines: 3
+  min_duplicates: 2
+  identical_clones_only: false
+
 github:
   labels: []
   ignore_labels: [sourcery-ignore]
@@ -33,6 +38,13 @@ These change how refactoring works and apply to editor plugins and the GitHub Bo
 ## Metrics options
 These configure how code metrics are displayed in the editor plugins.
 - [`metrics.quality_threshold`](#metrics.quality_threshold)
+
+## Clone detection options
+These configure the clone detection tool in the editor plugins.
+- [`clone_detection.min_lines`](#clone_detection.min_lines)
+- [`clone_detection.min_duplicates`](#clone_detection.min_duplicates)
+- [`clone_detection.identical_clones_only`](#clone_detection.identical_clones_only)
+
 
 ## GitHub options
 These apply just to the GitHub Bot:
@@ -75,6 +87,30 @@ methods with a score below this threshold will be shown as warnings in the Probl
 ```yaml
 metrics:
   quality_threshold: 25.0
+```
+
+### `clone_detection.min_lines` <a name="clone_detection.min_lines"></a>
+The minimum number of lines each code section must have to be picked up. The minimum value for this is 3.
+
+```yaml
+clone_detection:
+  min_lines: 3
+```
+
+### `clone_detection.min_duplicates` <a name="clone_detection.min_duplicates"></a>
+The minimum number of duplicate code sections there must be. The minimum value for this is 2.
+
+```yaml
+clone_detection:
+  min_duplicates: 2
+```
+
+### `clone_detection.identical_clones_only` <a name="clone_detection.identical_clones_only"></a>
+When this is set only exactly identical sections of duplicate code will be picked up.
+
+```yaml
+clone_detection:
+  identical_clones_only: false
 ```
 
 ### `github.ignore_labels` <a name="github.ignore_labels"></a>
