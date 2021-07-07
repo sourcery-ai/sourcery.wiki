@@ -1,5 +1,72 @@
 These changes are now available to our beta testers!
 
+# Sourcery 0.9.3
+
+## New option to permanently turn off a type of refactoring for a user
+
+When a refactoring only uses one proposal, there will now be a menu option in VS Code and PyCharm to ;Never show me this refactoring', or 'Turn off this refactoring permanently'.
+This will permanently disable this proposal, and it will not be displayed to the user again on that machine. This configuration is stored in a `.sourcery.yaml` file in the user's config location (`.config/sourcery`) on linux.
+Other configuration can also be set up in this file, for example to configure the clone detection parameters.
+
+When this option is taken a notification is displayed to the user asking for feedback and giving them the location of this config file if they wish to edit it and undo the action.
+
+As part of these changes the 'skip all' menu option has been removed, to avoid having too many Sourcery options. Adding `# sourcery: skip` to a function definition will still work as before.
+
+Note - in PyCharm this feature will not function until we do a new release of the PyCharm plugin - coming soon.
+
+## New refactorings
+
+## <a name="merge-except-handler"></a>Merge Except Handler
+
+#### Sourcery refactoring id: `merge-except-handler`
+
+#### Description:
+
+Merge except handlers with identical code blocks
+
+#### Before:
+
+```python
+try:
+    connect(credentials)
+except ConnectionError as e:
+    log_error(e)
+except RuntimeError as e:
+    log_error(e)
+```
+
+#### After:
+
+```python
+try:
+    connect(credentials)
+except (ConnectionError, RuntimeError) as e:
+    log_error(e)
+```
+
+#### Explanation:
+
+Reduce repetition across equivalent exception handlers by combining them into one with a tuple.
+
+
+Extends the min-max-identity refactoring to the following case:
+
+```python3
+c = a if a < b else b
+```
+```python3
+c = min(a, b)
+```
+
+
+## Bug fixes
+
+- No longer suggest comprehensions containing an `await` or `yield`
+- Scan for refactoring and detect clones will now work correctly in VS Code on Windows
+- Fix issue where Sourcery could incorrectly suggest removal of a variable used in a pandas query
+
+# Sourcery 0.9.2
+
 # Class level extract method (VS Code only)
 Sourcery can now perform class-level refactorings. The first one is extracting duplicate code into methods at the class level.
 
