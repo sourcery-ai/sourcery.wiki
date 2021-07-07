@@ -64,6 +64,7 @@ c = min(a, b)
 - No longer suggest comprehensions containing an `await` or `yield`
 - Scan for refactoring and detect clones will now work correctly in VS Code on Windows
 - Fix issue where Sourcery could incorrectly suggest removal of a variable used in a pandas query
+- Fix spike in CPU/memory on VS Code shutdown
 
 # Sourcery 0.9.2
 
