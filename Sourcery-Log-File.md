@@ -6,6 +6,6 @@ The Sourcery.log file collects information useful for debugging potential issues
 
 Depending on your operating system you can find Sourcery at:
 
-Linux: `~/.local/share/sourcery/sourcery.log`
-Mac `~/Library/Application Support/sourcery/sourcery.log`
-Windows `%LOCAL_APP_DATA%/sourcery/sourcery.log` or `%APP_DATA%/sourcery/sourcery.log`
+- Linux: `~/.local/share/sourcery/sourcery.log`
+- Mac `~/Library/Application Support/sourcery/sourcery.log`
+- Windows `%LOCAL_APP_DATA%/sourcery/sourcery.log` or `%APP_DATA%/sourcery/sourcery.log`
