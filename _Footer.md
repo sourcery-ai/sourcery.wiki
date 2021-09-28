@@ -1,0 +1,1 @@
+Please visit our newer docs at https://docs.sourcery.ai
