@@ -1,3 +1,6 @@
+Please visit our newer docs at https://docs.sourcery.ai
+
+
 # What is Sourcery?
 
 Sourcery is an integration for your IDE or GitHub that suggests refactoring improvements to help make your code more readable and generally higher quality.
